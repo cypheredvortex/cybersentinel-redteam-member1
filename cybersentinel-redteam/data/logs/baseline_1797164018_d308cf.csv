@@ -1,0 +1,13 @@
+event_id,run_id,timestamp,scenario,source_ip,dest_ip,dest_port,protocol,event_type,status,payload_size,duration_ms,label,schema_version
+3ae2b162-b550-4461-835f-20a47aa47fec,baseline_1797164018_d308cf,2026-12-13T12:13:38.831518+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,198,2.28,benign,1.0.0
+bbe7d637-a378-4b32-a41c-aaff223abcb4,baseline_1797164018_d308cf,2026-12-13T12:13:39.031012+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,115,17.2,benign,1.0.0
+39f28b21-e41f-4de6-9e87-a4809ccfbfa2,baseline_1797164018_d308cf,2026-12-13T12:13:39.197986+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,32,15.48,benign,1.0.0
+bfe18e16-6ba5-409d-93b1-ad08ec38b3a1,baseline_1797164018_d308cf,2026-12-13T12:13:39.402782+00:00,baseline,127.0.0.1,127.0.0.1,9101,tcp,connection,success,192,2.74,benign,1.0.0
+cd9ca19d-6630-47ba-9308-33ad3cf04995,baseline_1797164018_d308cf,2026-12-13T12:13:39.662817+00:00,baseline,127.0.0.1,127.0.0.1,9101,tcp,connection,success,159,27.45,benign,1.0.0
+3c1f91ea-a6e1-417c-a9ae-9ffcb58ee92a,baseline_1797164018_d308cf,2026-12-13T12:13:39.893427+00:00,baseline,127.0.0.1,127.0.0.1,9102,tcp,connection,success,193,4.44,benign,1.0.0
+3fd82598-496a-4cfe-8d99-a63af435def7,baseline_1797164018_d308cf,2026-12-13T12:13:40.155426+00:00,baseline,127.0.0.1,127.0.0.1,9101,tcp,connection,success,193,4.49,benign,1.0.0
+671b7857-2140-4fe6-b2a4-01e02d8154bd,baseline_1797164018_d308cf,2026-12-13T12:13:40.377244+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,69,4.91,benign,1.0.0
+c9893e15-d240-4872-bd9e-b23cc081c0b6,baseline_1797164018_d308cf,2026-12-13T12:13:40.545988+00:00,baseline,127.0.0.1,127.0.0.1,9102,tcp,connection,success,256,4.36,benign,1.0.0
+dd925bfc-d9a3-4441-8b06-e529833f74bf,baseline_1797164018_d308cf,2026-12-13T12:13:40.782295+00:00,baseline,127.0.0.1,127.0.0.1,9101,tcp,connection,success,88,3.95,benign,1.0.0
+32e1be1e-1483-4054-af01-fce2a06f8a49,baseline_1797164018_d308cf,2026-12-13T12:13:41.055141+00:00,baseline,127.0.0.1,127.0.0.1,9102,tcp,connection,success,201,4.64,benign,1.0.0
+7cdff6ef-222b-4af3-ac46-6570952082f3,baseline_1797164018_d308cf,2026-12-13T12:13:41.308519+00:00,baseline,127.0.0.1,127.0.0.1,9102,tcp,connection,success,158,5.16,benign,1.0.0

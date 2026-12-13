@@ -1,0 +1,11 @@
+event_id,run_id,timestamp,scenario,source_ip,dest_ip,dest_port,protocol,event_type,status,payload_size,duration_ms,label,schema_version
+9e0e2471-1d7a-4592-bed0-6ab8a59a4866,baseline_1797159902_856b5c,2026-12-13T11:05:02.372808+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,59,1.35,benign,1.0.0
+0574fc0a-8da0-40fa-98dc-843aea4f8f09,baseline_1797159902_856b5c,2026-12-13T11:05:02.626139+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,217,12.45,benign,1.0.0
+8ce9fe1f-a24a-4519-a00a-97c4d98b7bbe,baseline_1797159902_856b5c,2026-12-13T11:05:02.885811+00:00,baseline,127.0.0.1,127.0.0.1,9102,tcp,connection,success,82,2.29,benign,1.0.0
+f5f40f3b-79e6-4ec9-9e9d-a58e64da12f7,baseline_1797159902_856b5c,2026-12-13T11:05:03.084535+00:00,baseline,127.0.0.1,127.0.0.1,9102,tcp,connection,success,251,1.89,benign,1.0.0
+86fca5a4-199e-4ec4-806a-3d5864971036,baseline_1797159902_856b5c,2026-12-13T11:05:03.392761+00:00,baseline,127.0.0.1,127.0.0.1,9102,tcp,connection,success,121,11.39,benign,1.0.0
+6a25a362-34fb-4e82-b252-b1be0c8f3680,baseline_1797159902_856b5c,2026-12-13T11:05:03.625970+00:00,baseline,127.0.0.1,127.0.0.1,9101,tcp,connection,success,67,12.7,benign,1.0.0
+76ea233c-8c39-4faa-863d-53dbbbcc7ff0,baseline_1797159902_856b5c,2026-12-13T11:05:03.807440+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,235,1.25,benign,1.0.0
+8672cba9-46d8-4fe2-b709-8b7a8bda8572,baseline_1797159902_856b5c,2026-12-13T11:05:04.026239+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,143,13.23,benign,1.0.0
+4e4ec811-b004-46f4-b2ba-a4b879e0c468,baseline_1797159902_856b5c,2026-12-13T11:05:04.236558+00:00,baseline,127.0.0.1,127.0.0.1,9101,tcp,connection,success,53,1.35,benign,1.0.0
+78a5e3a0-a0d4-4794-983f-6b0cc4e450bc,baseline_1797159902_856b5c,2026-12-13T11:05:04.524651+00:00,baseline,127.0.0.1,127.0.0.1,9100,tcp,connection,success,52,1.51,benign,1.0.0

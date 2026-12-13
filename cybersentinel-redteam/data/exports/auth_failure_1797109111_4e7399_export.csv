@@ -1,0 +1,12 @@
+event_id,run_id,timestamp,scenario,source_ip,dest_ip,dest_port,protocol,event_type,status,payload_size,duration_ms,label,schema_version
+6a853285-6c58-4cb9-b630-cfe6c913d769,auth_failure_1797109111_4e7399,2026-12-12T20:58:31.461645+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,8,33.18,credential_pressure,1.0.0
+f0d16e3b-1c9f-4365-94fe-70b7ea8f07ab,auth_failure_1797109111_4e7399,2026-12-12T20:58:31.658466+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,7,46.96,credential_pressure,1.0.0
+b11ea1be-4aa9-440f-82c3-8ed6f4d00e3c,auth_failure_1797109111_4e7399,2026-12-12T20:58:31.861500+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,9,44.09,credential_pressure,1.0.0
+71eaab00-59a3-4b31-9cb4-fdfd77b88ef2,auth_failure_1797109111_4e7399,2026-12-12T20:58:31.996685+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,8,44.84,credential_pressure,1.0.0
+db1270b7-d887-49de-b2ed-cdf40c03e43e,auth_failure_1797109111_4e7399,2026-12-12T20:58:32.171093+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,8,24.17,credential_pressure,1.0.0
+ad7df042-50b7-4b63-b1f9-d760da75929f,auth_failure_1797109111_4e7399,2026-12-12T20:58:32.353893+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,8,25.26,credential_pressure,1.0.0
+29e329b4-0a98-4702-8fbd-050562203ec3,auth_failure_1797109111_4e7399,2026-12-12T20:58:32.515622+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,8,34.17,credential_pressure,1.0.0
+5df7bb6f-3ece-485d-965f-2c92ddf6c435,auth_failure_1797109111_4e7399,2026-12-12T20:58:32.695674+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,9,21.59,credential_pressure,1.0.0
+31d42dec-9e65-4899-9443-a8734d44cd67,auth_failure_1797109111_4e7399,2026-12-12T20:58:32.932696+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,success,13,48.08,credential_pressure,1.0.0
+79c9706c-bb21-42dc-bc4c-1b82198d299d,auth_failure_1797109111_4e7399,2026-12-12T20:58:33.140102+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,failed,8,36.36,credential_pressure,1.0.0
+b55b560a-f015-46cb-a47e-2f39b9ec83a1,auth_failure_1797109111_4e7399,2026-12-12T20:58:33.295611+00:00,auth_failure,127.0.0.1,127.0.0.1,9300,tcp,login_attempt,success,13,31.99,credential_pressure,1.0.0
